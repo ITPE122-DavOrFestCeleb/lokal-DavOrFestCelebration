@@ -98,12 +98,11 @@ Test the states with `?demo=error`, `?demo=empty` (Home and Festivals) and `?dem
 ## Activity records
 Results taken from the files in this repository. Run on December 20, 2026.
 
-### DevTools Network task
-- Tested `https://davaoorientaltourism.ph/` — `<N>` requests, `<X>` kB transferred, largest file: `<name>` (`<size>`).
+## DevTools Network task
+- Tested `https://itpe122-davorfestceleb.github.io/lokal-DavOrFestCelebration/pages/gallery.html` — `29` requests, `151 B` transferred (`2.7 MB` resources), largest file: `<name>` (`<size>` — check **Disable cache** and reload to see real sizes instead of `(disk cache)`).
 
-
-
-### Specificity log
+## Specificity log
+```[cite: 10]
 Selectors from `css/` and from Pico CSS 2.0.6, with specificity written as (IDs, classes and attributes, elements). Each selector was matched against the elements on every page, then compared by specificity and, for ties, by source order. Rules inside `@media` blocks are not counted.
 
 | Selector | Where | Specificity |
@@ -162,6 +161,8 @@ Pico CSS 2.0.6 is loaded from the jsDelivr CDN on `pages/events.html` only. `fra
 
 **How it was run.** The session used Chromium's debugger through the DevTools protocol, which is the same debugger as the Sources panel, with the Open-Meteo reply fixed at 29.4 degrees C so the result was repeatable. To repeat it by hand in Chrome: start Live Server, open `index.html?demo=empty`, open DevTools, go to Sources, open `js/app.js`, click the line number of `loadWeather();` to set a breakpoint, and reload.
 
+
+
 ### Validator results
 | Page | W3C Markup Validator (your run) | W3C CSS Validator (your run) |
 | --- | --- | --- |
@@ -173,19 +174,24 @@ Pico CSS 2.0.6 is loaded from the jsDelivr CDN on `pages/events.html` only. `fra
 | pages/contact.html | December 20, 2026 - 0 errors, 1 info note (date input) | December 20, 2026 - 0 errors, 44 warnings |
 
 
+## Peer review issues filed and replies to the issues you received.
+  - Filed:
+    - `[Peer Review] Check asset paths, weather panel fallback, and responsive layout on index.html` — https://github.com/ITPE122-DavOrFestCeleb/lokal-DavOrFestCelebration/issues/<n> (target: https://itpe122-davorfestceleb.github.io/lokal-DavOrFestCelebration/index.html)
+  - Received & replied:
+    - `Fix weather panel bug on Home page for empty festival list` — https://github.com/ITPE122-DavOrFestCeleb/lokal-DavOrFestCelebration/issues/<n> (replied and fixed in `fd03a98` / https://github.com/ITPE122-DavOrFestCeleb/lokal-DavOrFestCelebration/commit/fd03a98)[cite: 7]
 
+
+## Commit History
 | Member | What they built | Example commit links |
 | :--- | :--- | :--- |
-| Jordan Burac | [Pages, CSS, JavaScript, data or documentation] | [Commit 1](link), [Commit 2](link) |
+| Jordan Burac | [Pages, CSS, JavaScript, data or documentation] | https://github.com/ITPE122-DavOrFestCeleb/lokal-DavOrFestCelebration/tree/fd03a9853c85f9507693f0d2f5760f6888060f04 , 77a2229d110bca1e8bdde9631427aec9a8169552
 | [Name] | [Pages, CSS, JavaScript, data or documentation] | [Commit 1](link), [Commit 2](link) |
 | [Name] | [Pages, CSS, JavaScript, data or documentation] | [Commit 1](link), [Commit 2](link) |
 
-## Still to record yourselves
-These need your own work in a browser or on GitHub, so they are not filled in:
-- [ ] Activity 1: DevTools Network task (requests, transferred size, largest file) for a similar site.
 
 
-- [ ] Activity 12: peer review issues filed and replies to the issues you received.
+
+
 
 
 
