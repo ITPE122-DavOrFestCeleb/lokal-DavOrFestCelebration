@@ -1,0 +1,24 @@
+/* base.css: design tokens, reset and type. Change a token here and it changes on every page. */
+:root{
+  --color-primary:#0b3c5d; --color-primary-deep:#072a42; --color-accent:#17703d; --color-sun:#f2b705;
+  --color-bg:#f4f8f6; --color-surface:#ffffff; --color-text:#17262e; --color-muted:#4d6270; --color-line:#d5e1dc;
+  --color-heading:#0b3c5d; --color-link:#0b5a8a; --color-header:#0b3c5d; --color-on-dark:#ffffff;
+  --gradient-overlay:linear-gradient(transparent,rgba(7,42,66,.82)); --color-on-accent:#ffffff; --color-on-dark-muted:#cfe0e8; --color-hover-on-dark:rgba(255,255,255,.14); --color-line-on-dark:rgba(255,255,255,.15); --color-note:#fff1c2; --color-note-text:#4a3600; --color-error:#b3261e;
+  --space-xs:.25rem; --space-s:.5rem; --space-m:1rem; --space-l:2rem; --space-xl:3.5rem;
+  --radius:.6rem; --radius-pill:99rem;
+  --font-body:system-ui,'Segoe UI',Roboto,sans-serif; --font-head:'Fraunces',Georgia,serif;
+  --fs-body:clamp(1rem,.95rem + .25vw,1.125rem); --fs-small:.875rem;
+  --fs-h1:clamp(2rem,1.4rem + 3vw,3.5rem); --fs-h2:clamp(1.5rem,1.2rem + 1.5vw,2.25rem); --fs-h3:clamp(1.15rem,1.05rem + .5vw,1.4rem);
+}
+@media (prefers-color-scheme: dark){:root{
+  --color-bg:#0f1c24; --color-surface:#16262f; --color-text:#e6eef2; --color-muted:#a3b5bf; --color-line:#2c414d;
+  --color-heading:#d4e8f0; --color-link:#8fc9ea; --color-accent:#3fb36e; --color-on-accent:#072a42; --color-note:#3b3210; --color-note-text:#f6e7a8; --color-error:#ff8a80;}}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--color-bg);color:var(--color-text);font-family:var(--font-body);font-size:var(--fs-body);line-height:1.65}
+h1,h2,h3{font-family:var(--font-head);color:var(--color-heading);line-height:1.2;margin:0 0 var(--space-s)}
+h1{font-size:var(--fs-h1)} h2{font-size:var(--fs-h2)} h3{font-size:var(--fs-h3)}
+p{margin:0 0 var(--space-m)}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--color-link)}
+:focus-visible{outline:3px solid var(--color-sun);outline-offset:2px}
+@media (prefers-reduced-motion: no-preference){html{scroll-behavior:smooth}}

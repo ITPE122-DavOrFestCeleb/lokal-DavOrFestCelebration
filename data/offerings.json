@@ -1,0 +1,337 @@
+[
+  {
+    "id": "sambuokan-festival",
+    "name": "Sambuokan Festival",
+    "category": "Cultural",
+    "municipality": "Mati City",
+    "detail": "October in Mati City",
+    "summary": "Mati City's biggest yearly celebration of unity and culture, held in the last week of October around the city's founding anniversary on October 29. Sambuokan comes from the Mandaya word \"buok\" (one), and the festival began in 2001. What to see: the street dancing competition (Hugyaw Sayaw sa Kadalanan in recent years), drum and lyre and performing arts contests, an Indigenous Peoples' Day, a Muslim Day, sports such as skimboarding at Dahican Beach, and the Abunda Festival of farmers and fisherfolk.",
+    "description": "Mati City's biggest yearly celebration of unity and culture, held in the last week of October around the city's founding anniversary on October 29. Sambuokan comes from the Mandaya word \"buok\" (one), and the festival began in 2001. What to see: the street dancing competition (Hugyaw Sayaw sa Kadalanan in recent years), drum and lyre and performing arts contests, an Indigenous Peoples' Day, a Muslim Day, sports such as skimboarding at Dahican Beach, and the Abunda Festival of farmers and fisherfolk. The 2026 edition ran October 26 to 30, and October 29 was a special non-working day in Mati. Visitor tips: book rooms early because accommodation fills up, bring a hat and water for the street events, and check the City of Mati Tourism Office for the program. The 2025 edition was cancelled after the October 10, 2025 earthquakes, so confirm each year's plans before you travel. Nearby: Dahican Beach, Pujada Bay and the Davao Oriental provincial museum.",
+    "image": "images/sambuokan-festival-960.jpg",
+    "imageSmall": "images/sambuokan-festival-480.jpg",
+    "tags": [
+      "Mati City",
+      "Cultural",
+      "October"
+    ],
+    "season": {
+      "start": "10-25",
+      "end": "10-29"
+    },
+    "featured": true,
+    "verified": true,
+    "photo": true,
+    "alt": "Street dancers in red and gold costumes with feathered headdresses at the Sambuokan Festival in Mati City"
+  },
+  {
+    "id": "pujada-bay-festival",
+    "name": "Pujada Bay Festival",
+    "category": "Community",
+    "municipality": "Mati City",
+    "detail": "June in Mati City",
+    "summary": "Mati's yearly celebration of Pujada Bay, a member of the Most Beautiful Bays in the World club, held around June 18 to 19. It started in 2004 to promote and protect the bay.",
+    "description": "Mati's yearly celebration of Pujada Bay, a member of the Most Beautiful Bays in the World club, held around June 18 to 19. It started in 2004 to promote and protect the bay. Past programs have included banca (boat) races, a dragon boat race, the Mutya ng Mati pageant, an agri-tourism trade fair and the Bay Deep Mati freediving event. Visitor tips: pair the festival with a boat trip to Pujada Island, Waniban Island or Oak Island, and book boats through the City Tourism Office or an accredited resort. Visit the Baywalk and the Pujada Bay viewpoint, bring reef-safe sunscreen and do not touch the corals. Mati is about 182 km from Davao City, roughly 3.5 to 4 hours by road. Confirm the exact dates with the City of Mati each year.",
+    "image": "images/pujada-bay-festival-960.jpg",
+    "imageSmall": "images/pujada-bay-festival-480.jpg",
+    "tags": [
+      "Mati City",
+      "Community",
+      "June"
+    ],
+    "season": {
+      "start": "06-18",
+      "end": "06-19"
+    },
+    "featured": true,
+    "verified": true,
+    "photo": true,
+    "alt": "Wooden boats and people along the shore of a turquoise bay"
+  },
+  {
+    "id": "abunda-festival",
+    "name": "Abunda Festival",
+    "category": "Agricultural & Harvest",
+    "municipality": "Mati City",
+    "detail": "October in Mati City",
+    "summary": "Mati City's festival for its farmers, fisherfolk and livestock raisers, created by City Ordinance No.",
+    "description": "Mati City's festival for its farmers, fisherfolk and livestock raisers, created by City Ordinance No. 500 (2021) and first held in October 2021. It runs alongside the Sambuokan Festival in late October. Highlights: the Kabaw sa Kadalanan carabao float parade (added in 2022), where decorated carabaos show the harvests and crafts of different barangays; a recognition night for farmer and fisherfolk associations; cooking contests; and product showcases with discounted sales at the Farmers' Bagsakan Center in Sitio Tagawisan, Barangay Badas. The 2026 program also listed a fishing net making contest, a biggest harvest contest and a farmers and fisherfolk forum. Visitor tips: this is a good time to buy fresh local produce and seafood, and only registered sellers may sell at the Bagsakan Center. Ask the City Agriculture Office for the schedule.",
+    "image": "images/abunda-festival-960.jpg",
+    "imageSmall": "images/abunda-festival-480.jpg",
+    "tags": [
+      "Mati City",
+      "Agricultural & Harvest",
+      "October"
+    ],
+    "season": {
+      "start": "10-25",
+      "end": "10-29"
+    },
+    "featured": false,
+    "verified": true,
+    "photo": true,
+    "alt": "Smiling dancers in colorful beaded costumes sitting on the grass beside large green leaf props"
+  },
+  {
+    "id": "bay-deep-mati-freediving-festival",
+    "name": "BAY DEEP MATI Freediving Festival",
+    "category": "Sports & Adventure",
+    "municipality": "Mati City",
+    "detail": "June in Mati City",
+    "summary": "The Philippines' first government-led freediving festival, held in the clear waters of Pujada Bay, Mati City.",
+    "description": "The Philippines' first government-led freediving festival, held in the clear waters of Pujada Bay, Mati City. It was first staged on September 23 to 26, 2022 by the Department of Tourism-Davao, the City of Mati and the Philippine Commission on Sports Scuba Diving, with 65 certified freedivers. The city then announced it would become a yearly event within the June Pujada Bay Festival, and a second edition was held on June 18, 2023 with more than 70 participants. Dive sites promoted by the city include Waniban Island, The Walls at Blue Bless Resort, Pujada Island, Oak Island and Michelle's Garden. Activities have included sunrise yoga and underwater photography workshops. Visitor tips: the competition dives are for certified freedivers, so other visitors can enjoy the beach or snorkeling with an accredited operator. Never freedive alone, and follow the safety boats and rangers. Later editions have not been confirmed, so check with the City Tourism Office.",
+    "image": "images/bay-deep-mati-freediving-festival-960.jpg",
+    "imageSmall": "images/bay-deep-mati-freediving-festival-480.jpg",
+    "tags": [
+      "Mati City",
+      "Sports & Adventure",
+      "June"
+    ],
+    "season": {
+      "start": "06-18",
+      "end": "06-18"
+    },
+    "featured": false,
+    "verified": false,
+    "photo": true,
+    "alt": "Freedivers swimming above a coral reef, seen from below with sunlight at the water surface"
+  },
+  {
+    "id": "krismasayahan",
+    "name": "KrismaSayahan",
+    "category": "Religious & Holiday",
+    "municipality": "Mati City",
+    "detail": "December in Mati City",
+    "summary": "Mati City's month-long Christmas celebration, opened in early December with a Christmas tree lighting at the FGR Mati Park and Baywalk.",
+    "description": "Mati City's month-long Christmas celebration, opened in early December with a Christmas tree lighting at the FGR Mati Park and Baywalk. In 2019 the opening was on December 3, with hundreds of parols hung along the downtown center islands. Activities have included caroling, parol-making and Christmas dance contests, and gift-giving programs for children and city employees. The same opening also reopened the Mati Pylon, an obelisk designed in 1979 by National Artist Juan Nakpil that marks the city's zero point. Visitor tips: evenings are best for the lights along the Baywalk, and the holiday season is a good time to add a beach stay at Dahican. Programs change each year, so check the City of Mati Information Office for the current schedule.",
+    "image": "images/krismasayahan-960.jpg",
+    "imageSmall": "images/krismasayahan-480.jpg",
+    "tags": [
+      "Mati City",
+      "Religious & Holiday",
+      "December"
+    ],
+    "season": {
+      "start": "12-01",
+      "end": "12-31"
+    },
+    "featured": false,
+    "verified": false,
+    "photo": true,
+    "alt": "The I Love Mati sign at the Mati Baywalk at sunset, with boats on the bay and mountains behind"
+  },
+  {
+    "id": "bauldayawan-festival",
+    "name": "Bauldayawan Festival",
+    "category": "Agricultural & Harvest",
+    "municipality": "San Isidro",
+    "detail": "June in San Isidro",
+    "summary": "San Isidro's thanksgiving festival for a good harvest, usually held around the third week of June.",
+    "description": "San Isidro's thanksgiving festival for a good harvest, usually held around the third week of June. The name joins three words: \"baul\" (farm, in Mandaya), \"da\" (from dagat, sea) and \"yawan\" (to keep). One listing reports street dancing, a float parade, an agri-trade fair and cultural presentations. Listings differ on exact dates (one gives June 14 to 17, another June 28), and the provincial government lists San Isidro's Bonsai Festival on June 17 to 18, so confirm with the municipal government. Nearby: the Mt. Hamiguitan Range Wildlife Sanctuary, the only mountain in the Philippines inscribed as a UNESCO World Heritage Site, known for its pygmy \"bonsai\" forest. Trekking needs advance booking, and the trails close for an annual off-season (July 1 to September 30 in 2026), so check the sanctuary office before planning a hike.",
+    "image": "images/bauldayawan-festival-960.jpg",
+    "imageSmall": "images/bauldayawan-festival-480.jpg",
+    "tags": [
+      "San Isidro",
+      "Agricultural & Harvest",
+      "June"
+    ],
+    "season": {
+      "start": "06-14",
+      "end": "06-17"
+    },
+    "featured": false,
+    "verified": false,
+    "photo": true,
+    "alt": "Street dancers in beaded costumes carrying baskets of corn and tropical fruit props, with crowds along the road"
+  },
+  {
+    "id": "kalindugan-festival",
+    "name": "Kalindugan Festival",
+    "category": "Cultural",
+    "municipality": "Caraga",
+    "detail": "October in Caraga",
+    "summary": "A two-day celebration of Mandaya culture held every October in Sitio Sangab, Barangay Pichon, Caraga, described by the provincial government as one of the most authentic cultural gatherings in the Davao Region.",
+    "description": "A two-day celebration of Mandaya culture held every October in Sitio Sangab, Barangay Pichon, Caraga, described by the provincial government as one of the most authentic cultural gatherings in the Davao Region. Kalindugan is a Mandaya word linked to \"rising up\" and to the community's foundation, and the festival began about a year after the Indigenous Peoples' Rights Act was passed. It marked its silver anniversary (25th edition) with the 13 Mandaya communities of the area. What to see: dances, songs and chants, a community parade, exhibits of dagmay (woven abaca cloth) and Mandaya crafts, indigenous cuisine, games and student performances with bamboo instruments. Visitor tips: Sangab is an upland village about 21 to 30 km from the Caraga highway or town center, so arrange transport and permission through the Caraga municipal government, bring cash and rain gear, and ask before photographing rituals or people. In town, visit the San Salvador del Mundo church, described by the province as the oldest community church in Mindanao.",
+    "image": "images/kalindugan-festival-960.jpg",
+    "imageSmall": "images/kalindugan-festival-480.jpg",
+    "tags": [
+      "Caraga",
+      "Cultural",
+      "October"
+    ],
+    "season": {
+      "start": "10-28",
+      "end": "10-29"
+    },
+    "featured": true,
+    "verified": true,
+    "photo": true,
+    "alt": "Mandaya women in beaded costumes laughing in the rain while holding woven baskets"
+  },
+  {
+    "id": "kutoo-festival",
+    "name": "Kutoo Festival",
+    "category": "Cultural",
+    "municipality": "Cateel",
+    "detail": "October in Cateel",
+    "summary": "Cateel's street dancing festival honoring \"kutoo\", the pre-harvest ritual or prayer of Mandaya rice farmers.",
+    "description": "Cateel's street dancing festival honoring \"kutoo\", the pre-harvest ritual or prayer of Mandaya rice farmers. Cateel is considered the rice granary of Davao Oriental's east coast. The dance routines follow the seven footsteps of the ritual, and palay (rice stalks) are the main props. It is the closing highlight of Araw ng Cateel, the town's founding anniversary: in 2023, its 20th edition, it was held on October 25 at Centennial Park in Poblacion, with school contingents competing in elementary and secondary/tertiary categories. Another directory lists the festival on October 29. Visitor tips: Cateel is in the far north of the province, so plan an overnight stay. Pair the trip with Aliwagwag Falls in the Aliwagwag Protected Landscape, but confirm that the eco park is open first, because the province has been preparing its reopening.",
+    "image": "images/kutoo-festival-960.jpg",
+    "imageSmall": "images/kutoo-festival-480.jpg",
+    "tags": [
+      "Cateel",
+      "Cultural",
+      "October"
+    ],
+    "season": {
+      "start": "10-25",
+      "end": "10-25"
+    },
+    "featured": false,
+    "verified": false,
+    "photo": true,
+    "alt": "Students in red and blue costumes dancing with winnowing trays and bamboo poles in front of the Kutoo Festival backdrop"
+  },
+  {
+    "id": "almasiga-festival",
+    "name": "Almasiga Festival",
+    "category": "Cultural",
+    "municipality": "Governor Generoso",
+    "detail": "August in Governor Generoso",
+    "summary": "Governor Generoso's historical festival, held around August 1 together with the town's anniversary, that recounts the town's past and promotes it as an almasiga (almaciga) trading center then and now.",
+    "description": "Governor Generoso's historical festival, held around August 1 together with the town's anniversary, that recounts the town's past and promotes it as an almasiga (almaciga) trading center then and now. Almasiga is a forest tree whose resin is tapped by indigenous tappers and traded, and the town is also known as the fishing capital of the province. Visitor tips: Governor Generoso is a good base for diving. Sigaboy Island, The Wall in Barangay Tagabebe and Cape San Agustin were the dive sites of the 2019 Sawom Dabaw dive festival. Cape San Agustin's altar-like rock formations are locally associated with an early mass said by St. Francis Xavier, which is a local tradition whose historical details should be confirmed. The Governor Generoso side of the Mt. Hamiguitan trail closes during the annual off-season (July 1 to September 30 in 2026), which includes early August. Confirm the festival schedule with the municipal government.",
+    "image": "images/almasiga-festival-960.jpg",
+    "imageSmall": "images/almasiga-festival-480.jpg",
+    "alt": "Dancers in green and gold costumes with spiked headdresses performing in a street parade at the Almasiga Festival in Governor Generoso",
+    "tags": [
+      "Governor Generoso",
+      "Cultural",
+      "August"
+    ],
+    "season": {
+      "start": "08-01",
+      "end": "08-01"
+    },
+    "featured": false,
+    "verified": true,
+    "photo": true
+  },
+  {
+    "id": "karadya-festival",
+    "name": "Karadya Festival",
+    "category": "Cultural",
+    "municipality": "Lupon",
+    "detail": "December in Lupon",
+    "summary": "Karadya Festival is listed for Lupon in a diocesan directory (December 18 to 19), but no municipal, provincial or news source found so far describes it, so its program, meaning and current dates still need to be confirmed with the Lupon local government.",
+    "description": "Karadya Festival is listed for Lupon in a diocesan directory (December 18 to 19), but no municipal, provincial or news source found so far describes it, so its program, meaning and current dates still need to be confirmed with the Lupon local government. What is documented for Lupon: it is one of the gulf towns on Davao Gulf, it celebrates Araw ng Lupon (the anniversary of its creation as a municipality) on August 7 to 8, and its town fiesta of San Vicente Ferrer is on April 26 to 27. The area was historically home to Mandaya and Mansaka upland communities and Kalagan coastal communities. Visitor tips: if you plan to attend in December, ask the Lupon municipal government or tourism office whether the festival is on and where the main events are held.",
+    "image": "images/karadya-festival-960.jpg",
+    "imageSmall": "images/karadya-festival-480.jpg",
+    "tags": [
+      "Lupon",
+      "Cultural",
+      "December"
+    ],
+    "season": {
+      "start": "12-18",
+      "end": "12-19"
+    },
+    "featured": false,
+    "verified": false,
+    "photo": true,
+    "alt": "Dancers in pink, green and gold costumes performing a street dance in front of orange festival props"
+  },
+  {
+    "id": "manayan-festival",
+    "name": "Manayan Festival",
+    "category": "Cultural",
+    "municipality": "Manay",
+    "detail": "October in Manay",
+    "summary": "Manayan Festival is listed for Manay in a diocesan directory (October 24 to 25), which matches the dates of the town's parochial fiesta of St.",
+    "description": "Manayan Festival is listed for Manay in a diocesan directory (October 24 to 25), which matches the dates of the town's parochial fiesta of St. Francis Xavier. The best documented celebration is Araw ng Manay, the town's anniversary, which the provincial government lists for October 20 to 23. The 126th edition in 2023 began on October 4 with the theme \"Celebrating the Diverse and Resilient Culture and Heritage of Manay\", and the Pinta Manay art contest was a highlight of the 2019 edition. Manay also held its first Ugbos cooking showdown in May 2023 for ugbos, a traditional Manay dish. The town is nicknamed the Tribe Capital of the Philippines, and attractions include Tagdalid Falls and Rising Sun Beach Resort. Visitor tips: the epicenter of the October 10, 2025 earthquakes was off the Manay coast, so confirm road, venue and resort conditions with the municipal government before you travel.",
+    "image": "images/manayan-festival-960.jpg",
+    "imageSmall": "images/manayan-festival-480.jpg",
+    "tags": [
+      "Manay",
+      "Cultural",
+      "October"
+    ],
+    "season": {
+      "start": "10-20",
+      "end": "10-25"
+    },
+    "featured": false,
+    "verified": false,
+    "photo": true,
+    "alt": "Two dancers in beaded red, blue and gold costumes with colorful pompom headdresses, with a crowd behind them"
+  },
+  {
+    "id": "lubmahuma-festival",
+    "name": "Lubmahuma Festival",
+    "category": "Cultural",
+    "municipality": "Tarragona",
+    "detail": "Month to be confirmed in Tarragona",
+    "summary": "Lubmahuma Festival appears for Tarragona in older directories (one lists it as a July 1 provincial festival), but no municipal or news source found describes it, so confirm its status with the Tarragona local government.",
+    "description": "Lubmahuma Festival appears for Tarragona in older directories (one lists it as a July 1 provincial festival), but no municipal or news source found describes it, so confirm its status with the Tarragona local government. What is documented: Tarragona celebrates Araw ng Tarragona on June 12 to 18. In 2026 the week-long program for the town's 60th founding anniversary included the first Ka'aNiYogan Festival, with the Yogyogan sa Dalan street dance and Palutaw sa Dalan float competitions on June 16, the Bobay ng Ka'aNiYogan coronation at Plaza de Tarragona on June 17, and a thanksgiving mass and anniversary ceremony on June 18. Tarragona also entered its first contingent in the Kadayawan Indak-Indak sa Kadalanan in Davao City in 2026. The town fiesta of San Pedro Claver is on September 15 to 16. Visitor tips: check the municipal government for the festival schedule and bring rain gear.",
+    "image": "images/lubmahuma-festival-960.jpg",
+    "imageSmall": "images/lubmahuma-festival-480.jpg",
+    "tags": [
+      "Tarragona",
+      "Cultural"
+    ],
+    "season": {
+      "start": "06-12",
+      "end": "06-18"
+    },
+    "featured": false,
+    "verified": false,
+    "photo": true,
+    "alt": "Performers on stage lifting baskets overhead at the Ka'aNiYogan Festival during Araw ng Tarragona 2026"
+  },
+  {
+    "id": "pabulig-festival",
+    "name": "Pabulig Festival",
+    "category": "Agricultural & Harvest",
+    "municipality": "Boston",
+    "detail": "June in Boston",
+    "summary": "Boston's community festival for the traditional rice planting and the plentiful harvest, held around June 18 to 19. \"Pabulig\" comes from \"bulig\", meaning to help, and reflects bayanihan, the spirit of neighbors helping one another.",
+    "description": "Boston's community festival for the traditional rice planting and the plentiful harvest, held around June 18 to 19. \"Pabulig\" comes from \"bulig\", meaning to help, and reflects bayanihan, the spirit of neighbors helping one another. Boston is the northernmost and least populated municipality of Davao Oriental, has a rainy tropical climate, and celebrates its town fiesta of San Nicholas de Tolentino on September 5 to 6. Another listing gives the festival as June 21, so confirm the date. Visitor tips: Boston is far from Mati, so plan an overnight stay, bring rain gear and cash, and ask the municipal government about the program and where the main events are held.",
+    "image": "images/pabulig-festival-960.jpg",
+    "imageSmall": "images/pabulig-festival-480.jpg",
+    "tags": [
+      "Boston",
+      "Agricultural & Harvest",
+      "June"
+    ],
+    "season": {
+      "start": "06-18",
+      "end": "06-19"
+    },
+    "featured": false,
+    "verified": true,
+    "photo": true,
+    "alt": "Dancers in gold and red costumes with green leaves lifting a golden crowned statue on a brightly lit stage"
+  },
+  {
+    "id": "banayan-festival",
+    "name": "Banayan Festival",
+    "category": "Agricultural & Harvest",
+    "municipality": "Banaybanay",
+    "detail": "October in Banaybanay",
+    "summary": "Banaybanay's annual thanksgiving festival honoring the early peoples who settled the town and giving thanks for a bountiful rice harvest.",
+    "description": "Banaybanay's annual thanksgiving festival honoring the early peoples who settled the town and giving thanks for a bountiful rice harvest. Banaybanay is called the ricefield capital of Davao Oriental. The provincial government describes the festival as a month-long celebration in October, while other listings place the main day around October 28 or in the third week of October. Banaybanay is one of the gulf towns on Davao Gulf, and its town fiesta of San Isidro Labrador is on April 26 to 27. Visitor tips: harvest festivals are a good chance to see rice-farming communities and local products, so ask the municipal government about the program, farm visits and where the main events are held.",
+    "image": "images/banayan-festival-960.jpg",
+    "imageSmall": "images/banayan-festival-480.jpg",
+    "tags": [
+      "Banaybanay",
+      "Agricultural & Harvest",
+      "October"
+    ],
+    "season": {
+      "start": "10-01",
+      "end": "10-31"
+    },
+    "featured": false,
+    "verified": true,
+    "photo": true,
+    "alt": "Performers in red and yellow costumes dancing on a stage in front of tall baskets filled with corn"
+  }
+]

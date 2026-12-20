@@ -1,0 +1,47 @@
+/* layout.css: header, nav, footer, page grids. Mobile first: base rules are for a 360px screen. */
+.container{width:min(72rem,100% - 2rem);margin-left:auto;margin-right:auto}
+.stack{padding-block:var(--space-l)} .stack>*+*{margin-top:var(--space-m)}
+.skip{display:block;padding:var(--space-s) var(--space-m);background:var(--color-sun);color:var(--color-primary-deep);transform:translateY(-200%)}
+.skip:focus{transform:none}
+.weave{height:.9rem;background:var(--color-primary-deep);border-top:.3rem solid var(--color-sun);border-bottom:.3rem solid var(--color-accent)}
+
+/* Flexbox: header and nav are one row of items that wrap, so Flexbox fits. */
+.site-header{position:sticky;top:0;z-index:10;background:var(--color-header);color:var(--color-on-dark)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-s) var(--space-m);padding-block:var(--space-s)}
+.brand{display:flex;align-items:center;gap:var(--space-s);color:var(--color-on-dark);text-decoration:none;font-family:var(--font-head);line-height:1.1}
+.brand small{display:block;font-family:var(--font-body);font-size:var(--fs-small)}
+.brand-mark{width:1.6rem;height:1.6rem;background:var(--color-sun);border:.3rem solid var(--color-accent);transform:rotate(45deg)}
+.nav-toggle{font:inherit;padding:var(--space-s) var(--space-m);border:2px solid var(--color-sun);border-radius:var(--radius);background:transparent;color:var(--color-on-dark);cursor:pointer}
+.site-nav{flex-basis:100%}
+.js .site-nav:not(.is-open){display:none}
+.site-nav ul{display:flex;flex-direction:column;gap:var(--space-xs);list-style:none;margin:0;padding:0}
+.site-nav a{display:block;padding:var(--space-s) var(--space-m);border-radius:var(--radius);color:var(--color-on-dark);text-decoration:none}
+.site-nav a:hover{background:var(--color-hover-on-dark)}
+.site-nav a[aria-current="page"]{background:var(--color-sun);color:var(--color-primary-deep);font-weight:700}
+
+/* Flexbox: footer columns are independent boxes that wrap to the next line when space runs out. */
+.site-footer{background:var(--color-primary-deep);color:var(--color-on-dark-muted);margin-top:var(--space-xl)}
+.foot{display:flex;flex-wrap:wrap;gap:var(--space-l);padding-block:var(--space-l)}
+.foot section{flex:1 1 14rem}
+.foot h2{font-size:var(--fs-h3);color:var(--color-on-dark)}
+.foot ul{list-style:none;margin:0;padding:0} .foot a{color:var(--color-on-dark-muted)}
+.foot-note{text-align:center;font-size:var(--fs-small);margin:0;padding:var(--space-m);border-top:1px solid var(--color-line-on-dark)}
+
+/* Grid: the Home page has named areas that rearrange as a whole, so Grid fits. */
+.home-grid{width:min(72rem,100% - 2rem);margin:var(--space-l) auto 0;display:grid;gap:var(--space-xl) var(--space-l);grid-template-areas:"hero" "intro" "highlights" "location"}
+.hero{grid-area:hero} .intro{grid-area:intro} .highlights{grid-area:highlights} .location{grid-area:location}
+
+/* Grid: gallery tiles are equal cells that fill each row at any width, with no media queries. */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:var(--space-m)}
+
+/* Grid: a two-column form-and-info split on the Contact page. */
+.split{display:grid;gap:var(--space-l)}
+
+/* Breakpoints are min-width and sit where the content needed room, not at device widths. */
+@media (min-width:48rem){            /* 768px: nav fits in one row, Home and Contact go two columns */
+  .nav-toggle{display:none}
+  .site-nav,.js .site-nav:not(.is-open){display:block;flex-basis:auto}
+  .site-nav ul{flex-direction:row}
+  .home-grid{grid-template-columns:1fr 1fr;grid-template-areas:"hero hero" "intro location" "highlights highlights"}
+  .split{grid-template-columns:3fr 2fr}
+}

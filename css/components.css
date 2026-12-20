@@ -1,0 +1,56 @@
+/* components.css: reusable parts (.btn, .card, .media, .badge, forms, states). */
+.btn{display:inline-block;font:inherit;font-weight:700;padding:var(--space-s) var(--space-m);border:2px solid var(--color-sun);border-radius:var(--radius);background:var(--color-sun);color:var(--color-primary-deep);text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn-outline{background:transparent;border-color:var(--color-link);color:var(--color-link)}
+.btn-outline:hover{background:var(--color-link);color:var(--color-surface);filter:none}
+.btn[aria-pressed="true"]{background:var(--color-primary);border-color:var(--color-primary);color:var(--color-on-dark)}
+
+/* Hero: picture and text share one grid cell, so the text sits on the image without absolute positioning. */
+.hero{display:grid;border-radius:var(--radius);overflow:hidden;min-height:22rem}
+.hero>*{grid-area:1/1}
+.hero img{width:100%;height:100%;object-fit:cover}
+.hero-text{align-self:end;padding:var(--space-l) var(--space-m) var(--space-m);background:var(--gradient-overlay);color:var(--color-on-dark)}
+.hero-text h1{color:var(--color-on-dark);max-width:16ch}
+.tagline{font-family:var(--font-head);font-size:var(--fs-h3);color:var(--color-sun)}
+/* Grid: terms and descriptions need two aligned columns. */
+.glance{display:grid;grid-template-columns:max-content 1fr;gap:var(--space-s) var(--space-m);margin:0}
+.glance dt{font-weight:700;color:var(--color-heading)} .glance dd{margin:0}
+.weather{font-size:var(--fs-h3)} .temp{font-family:var(--font-head);font-size:var(--fs-h1);color:var(--color-heading);margin:0}
+
+/* Flexbox cards: one per row on a phone, two from 40rem, three from 64rem, same width in every row. */
+.cards{display:flex;flex-wrap:wrap;gap:var(--space-m);margin-bottom:var(--space-m)}
+/* While the cards load, hold their place so the footer does not jump when they appear. */
+.cards[aria-busy="true"]{min-height:100vh}
+.card{flex:0 0 100%;display:flex;flex-direction:column;background:var(--color-surface);border:1px solid var(--color-line);border-radius:var(--radius);overflow:hidden}
+/* Flexbox: card text stacks top to bottom, and margin-top:auto pushes the button to the bottom edge. */
+.card-body{display:flex;flex-direction:column;gap:var(--space-xs);padding:var(--space-m);flex:1}
+.card-body .btn{align-self:flex-start;margin-top:auto}
+/* Flexbox: the place and category sit in one row and wrap when space runs out. */
+.meta{display:flex;flex-wrap:wrap;gap:0 var(--space-m);color:var(--color-muted);font-size:var(--fs-small);margin:0}
+.detail{font-weight:700;margin:0}
+.badge{display:inline-block;align-self:flex-start;padding:0 var(--space-s);border:1px solid var(--color-line);border-radius:var(--radius-pill);font-size:var(--fs-small);color:var(--color-muted)}
+.badge-on{background:var(--color-accent);border-color:var(--color-accent);color:var(--color-on-accent)}
+@media (min-width:40rem){.card{flex-basis:48%}}
+@media (min-width:64rem){.card{flex-basis:32%}}
+
+/* Flexbox media object: image beside text, wrapping under it on narrow screens. */
+.media{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-m) var(--space-l)}
+.media-img{flex:1 1 18rem;border-radius:var(--radius)}
+.media-text{flex:2 1 20rem}
+@media (min-width:48rem){.media-reverse .media-img{order:2}}
+
+/* Flexbox: the search box and sort menu share a row and wrap on narrow screens; the filter buttons wrap the same way. */
+.toolbar{display:flex;flex-wrap:wrap;gap:var(--space-m)} .toolbar .field:first-child{flex:2 1 16rem} .toolbar .field:last-child{flex:1 1 10rem}
+.filters{display:flex;flex-wrap:wrap;gap:var(--space-s)}
+.count{color:var(--color-muted)}
+.gallery figure{margin:0} .gallery img{width:100%;object-fit:cover;border-radius:var(--radius)}
+.gallery figcaption{font-size:var(--fs-small);color:var(--color-muted);padding-top:var(--space-xs)}
+
+/* Flexbox: label, input and error message stack in one column. */
+.field{display:flex;flex-direction:column;gap:var(--space-xs);margin-bottom:var(--space-m)}
+.field label{font-weight:700}
+.field input,.field select,.field textarea{font:inherit;padding:var(--space-s) var(--space-m);border:2px solid var(--color-line);border-radius:var(--radius);background:var(--color-surface);color:var(--color-text)}
+.field [aria-invalid="true"]{border-color:var(--color-error)}
+.error{color:var(--color-error);font-size:var(--fs-small);margin:0}
+.state{padding:var(--space-s) var(--space-m);border-left:5px solid var(--color-sun);border-radius:var(--radius);background:var(--color-note);color:var(--color-note-text)}
+.state[data-type="error"]{border-color:var(--color-error)} .state[data-type="ok"]{border-color:var(--color-accent)}

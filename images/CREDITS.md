@@ -1,0 +1,29 @@
+# Image credits
+
+This table gives the reference for every image on the portal: where it came from and, when known, who took it. The photographer is optional and permission is not recorded. The About page banner (hero) is an illustration made for this project. When you replace an image, keep the file names (a 480 px and a 960 px wide copy). Copy the first four columns into the References section of your documentation (Photo credits).
+
+| Files | Shows | Reference (source) | Photographer (optional) | Notes |
+|---|---|---|---|---|
+| hero-640.jpg, hero-1280.jpg | About page banner: sun over ocean waves (illustration) | Illustration generated for this project by the project group | n/a |  |
+| sambuokan-festival-480.jpg, sambuokan-festival-960.jpg | Sambuokan Festival, Mati City | https://www.festivalscape.com/philippines/davao-oriental/sambuokan-festival/ | Joirey Sumimba (verify against exact photo) | Original file: Sambuokan_Festival.JPG. |
+| pujada-bay-festival-480.jpg, pujada-bay-festival-960.jpg | Pujada Bay Festival, Mati City | https://www.koobo.ph/blogs/mati-pujada-bay-festival | Not listed | Original file: Pujada_Bay_Festival.png. |
+| abunda-festival-480.jpg, abunda-festival-960.jpg | Abunda Festival, Mati City | https://region11.bfar.da.gov.ph/2021/11/16/mati-launches-abunda-festival/ | Christie Mae Ranque (verify against exact photo) | Original file: Abunda_Festival.jpg. |
+| bay-deep-mati-freediving-festival-480.jpg, bay-deep-mati-freediving-festival-960.jpg | BAY DEEP MATI Freediving Festival, Mati City | https://www.motourismo.ph/2022/10/first-bay-deep-mati-freediving-festival.html | Not listed | Original file: Free_Diving_Festival.jpg. |
+| krismasayahan-480.jpg, krismasayahan-960.jpg | KrismaSayahan, Mati City | https://www.koobo.ph/blogs/best-time-to-visit-mati | Not listed | Original file: Krismasayahan_Mati_City.jpg. A photographer logo is in the bottom-right corner but is too small to read. |
+| bauldayawan-festival-480.jpg, bauldayawan-festival-960.jpg | Bauldayawan Festival, San Isidro | https://www.localphilippines.com/events/bauldayawan-festival | Not listed | Original file: San_Isidro_Davao_Oriental_festival.jpg. |
+| kalindugan-festival-480.jpg, kalindugan-festival-960.jpg | Kalindugan Festival, Caraga | https://www.sunstar.com.ph/davao/weekend/kalindugan-festival | Not listed | Original file: Kalindugan_Festival_Mandaya_Caraga_Sangab.jpg. |
+| kutoo-festival-480.jpg, kutoo-festival-960.jpg | Kutoo Festival, Cateel | https://www.sunstar.com.ph/davao/feature/kutoo-festival-a-tribute-to-cateels-rich-cultural-heritage | Errol Kim Cabrera / Cateel LGU (verify against exact photo) | Original file: Kutoo_Festival_Cateel_street_dancing.jpg. |
+| almasiga-festival-480.jpg, almasiga-festival-960.jpg | Almasiga Festival, Governor Generoso | https://experiencedavaooriental.weebly.com/fiestas-and-festivals.html | ivanhlee | The photographer's name is a watermark in the photo: "© ivanhlee | 2017". |
+| karadya-festival-480.jpg, karadya-festival-960.jpg | Karadya Festival, Lupon | https://potograpiyadavao.blogspot.com | kiwi bulaclac | Both names are a watermark in the photo. Original file: Lupon_Davao_Oriental_festival_street_dancing.jpg. |
+| manayan-festival-480.jpg, manayan-festival-960.jpg | Manayan Festival, Manay | https://www.sunstar.com.ph/davao/manay-at-127-stronger-brighter-future-for-manayans | Not listed | Original file: Manay_Davao_Oriental_festival_dancers.jpg. |
+| lubmahuma-festival-480.jpg, lubmahuma-festival-960.jpg | Lubmahuma Festival, Tarragona | https://www.sunstar.com.ph/davao/feature/tarragona-ends-1st-ever-kaaniyogan-festival-60th-founding-anniversary-with-a-bang | Not listed | Original file: Ka_aNiYogan_Festival_Tarragona_Davao_Oriental.jpg. The photo carries the Araw ng Tarragona and Ka'aNiYogan Festival logos (event logos, not a photographer). |
+| pabulig-festival-480.jpg, pabulig-festival-960.jpg | Pabulig Festival, Boston | https://newsinfo.inquirer.net/2070706/this-weeks-milestones-june-15-to-june-21 | Not listed | Original file: Boston_Davao_Oriental_festival_Pabulig.jpg. |
+| banayan-festival-480.jpg, banayan-festival-960.jpg | Banayan Festival, Banaybanay | https://www.festivalscape.com/philippines/davao-oriental/banayan-festival/ | Not listed | Original file: Banaybanay_Banayan_Festival_street_dance_Davao_Oriental.jpg. |
+| dahican-beach-480.jpg, dahican-beach-960.jpg | Dahican Beach, Mati City | https://www.philippinebeaches.org/quick-guide-dahican-beach-mati-davao-oriental/ | Not listed |  |
+| pujada-island-480.jpg, pujada-island-960.jpg | Pujada Island and Oak Island, Mati City | https://en.wikipedia.org/wiki/Pujada_Bay | Not listed |  |
+| aliwagwag-falls-480.jpg, aliwagwag-falls-960.jpg | Aliwagwag Falls, Cateel | https://en.wikipedia.org/wiki/Aliwagwag_Protected_Landscape | Not listed |  |
+| mount-hamiguitan-480.jpg, mount-hamiguitan-960.jpg | Mt. Hamiguitan Range Wildlife Sanctuary, San Isidro and Governor Generoso | https://whc.unesco.org/en/list/1403/ | Not listed |  |
+| tagdalid-falls-480.jpg, tagdalid-falls-960.jpg | Tagdalid Falls, Manay | https://manay.gov.ph/tourism | Not listed |  |
+| cape-san-agustin-480.jpg, cape-san-agustin-960.jpg | Cape San Agustin, Governor Generoso | https://govgenguide.com/travel-guides/cape-san-agustin-guide/ | Not listed |  |
+| mati-hero-640.jpg, mati-hero-1280.jpg | Home banner photo of Mati City | https://www.koobo.ph/mati-city/travel/guides/mati-city | Not listed |  |
+| i-love-mati-baywalk-640.jpg | I Love Mati sign at the Mati Baywalk Park, Gallery banner | https://www.syramay.com/i-love-mati-baywalk-park/ | Not listed |  |
