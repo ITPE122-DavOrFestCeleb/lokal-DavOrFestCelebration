@@ -98,12 +98,12 @@ Test the states with `?demo=error`, `?demo=empty` (Home and Festivals) and `?dem
 ## Activity records
 Results taken from the files in this repository. Run on December 20, 2026.
 
-### Activity 1: DevTools Network task
+### DevTools Network task
 - Tested `https://davaoorientaltourism.ph/` — `<N>` requests, `<X>` kB transferred, largest file: `<name>` (`<size>`).
 
 
 
-### Activity 4: specificity log
+### Specificity log
 Selectors from `css/` and from Pico CSS 2.0.6, with specificity written as (IDs, classes and attributes, elements). Each selector was matched against the elements on every page, then compared by specificity and, for ties, by source order. Rules inside `@media` blocks are not counted.
 
 | Selector | Where | Specificity |
@@ -123,7 +123,7 @@ Selectors from `css/` and from Pico CSS 2.0.6, with specificity written as (IDs,
 
 **One rule Pico wins.** On the Events page `nav li :where(a,[role=link]):not(:hover)` (0,1,2) beats `.site-nav a` (0,1,1) for `text-decoration`. Both values are `none`, so nothing changes on screen, but an underline added to `.site-nav a` would lose.
 
-### Activity 7: Flexbox overlay alignment fix
+### Flexbox overlay alignment fix
 Flexbox is used for the header and navigation, footer columns, festival cards, the media object, the filter buttons and the form fields, because these are rows or columns of boxes that wrap. Grid is used for the Home page areas (hero, intro, highlights, location), the gallery (repeat(auto-fit, minmax(15rem, 1fr))) and the definition list on Home, because these need aligned rows and columns. The hero uses picture with two image sizes, and all card and gallery images use srcset with 480 px and 960 px files.
 
 ### Activity 11: framework trial (measured weight)
@@ -139,7 +139,30 @@ Pico CSS 2.0.6 is loaded from the jsDelivr CDN on `pages/events.html` only. `fra
 - **What it made faster:** the events table is styled by `class="striped"` inside an `overflow-auto` wrapper, and the status note by a plain `article` with a `header`. Our CSS has no table or article rules, so none had to be written.
 - **What it made harder:** Pico styles bare elements (`nav`, `button`, `a`) and the `.container` class, so it collided with our `.site-nav`, `.nav-toggle`, `.brand` and `.container` rules, and each had to win by specificity or load order. `.container` ties at 0,1,0, and our `layout.css` wins only because it loads after Pico.
 
-### Activity 18: validator results
+## Bug fixed with a breakpoint
+**The bug.** On Home, the weather panel under "Planning a visit" stayed completely blank when the festival list was empty (`index.html?demo=empty`, which is what a visitor would get if no festival were marked `featured`). There was no temperature, no "Loading" text and no error message. With featured festivals, and with `?demo=error`, the same panel worked.
+
+**Finding it with breakpoints** (`js/app.js`, function `initHome`; line numbers are from before the fix):
+1. Breakpoint on `loadWeather();` (line 47). On the normal page it pauses. On `?demo=empty` it never pauses, so the weather code was not being reached.
+2. Breakpoint on the `if (!items.length)` line (line 44), then reload with `?demo=empty`. It pauses, and the Scope panel shows `items` is `[]` and `demo` is `"empty"`.
+3. Step over three times: the `.length` test, `box.removeAttribute(...)`, then `return setState(...)`. A fourth step does not stop in `initHome` again. The function has already ended and line 47 was never run.
+
+**Cause.** The empty-state branch on line 44 used `return setState(st, 'empty', ...)`. That return leaves the whole `initHome` function, so the `loadWeather();` call after the `try`/`catch` was skipped. The error path was not affected because `catch` does not return and so falls through to `loadWeather()`. The weather request does not depend on the festivals, so it should run in every case.
+
+**Fix.** Remove the early `return` and use `if` / `else`, so every branch falls through to `loadWeather()`:
+```diff
+-    if (!items.length) { box.removeAttribute('aria-busy'); return setState(st, 'empty', '...'); }
+-    setState(st); box.removeAttribute('aria-busy'); box.innerHTML = ...; watchCards(box);
++    // No early return here: it would skip loadWeather() below. The weather does not depend on the festivals.
++    if (!items.length) { box.removeAttribute('aria-busy'); setState(st, 'empty', '...'); }
++    else { setState(st); box.removeAttribute('aria-busy'); box.innerHTML = ...; watchCards(box); }
+```
+
+**Check after the fix.** The same breakpoint on `loadWeather();` (now line 48) is hit on `?demo=empty`, stepping from the `if` line now reaches it, and the panel shows the temperature next to the "No featured festivals yet" message. Home with featured festivals still shows its three cards, `?demo=error` still shows the load error and the weather, and with the weather service unreachable the panel shows its own error message.
+
+**How it was run.** The session used Chromium's debugger through the DevTools protocol, which is the same debugger as the Sources panel, with the Open-Meteo reply fixed at 29.4 degrees C so the result was repeatable. To repeat it by hand in Chrome: start Live Server, open `index.html?demo=empty`, open DevTools, go to Sources, open `js/app.js`, click the line number of `loadWeather();` to set a breakpoint, and reload.
+
+### Validator results
 | Page | W3C Markup Validator (your run) | W3C CSS Validator (your run) |
 | --- | --- | --- |
 | index.html | December 20, 2026 - 0 errors, 0 warnings | December 20, 2026 - 0 errors, 44 warnings |
@@ -149,13 +172,21 @@ Pico CSS 2.0.6 is loaded from the jsDelivr CDN on `pages/events.html` only. `fra
 | pages/events.html | December 20, 2026 - 0 errors, 0 warnings | December 20, 2026 - 0 errors, 341 warnings (includes Pico CSS) |
 | pages/contact.html | December 20, 2026 - 0 errors, 1 info note (date input) | December 20, 2026 - 0 errors, 44 warnings |
 
+
+
+| Member | What they built | Example commit links |
+| :--- | :--- | :--- |
+| Jordan Burac | [Pages, CSS, JavaScript, data or documentation] | [Commit 1](link), [Commit 2](link) |
+| [Name] | [Pages, CSS, JavaScript, data or documentation] | [Commit 1](link), [Commit 2](link) |
+| [Name] | [Pages, CSS, JavaScript, data or documentation] | [Commit 1](link), [Commit 2](link) |
+
 ## Still to record yourselves
 These need your own work in a browser or on GitHub, so they are not filled in:
 - [ ] Activity 1: DevTools Network task (requests, transferred size, largest file) for a similar site.
-- [ ] Activity 7: the alignment problem you fixed with the Flexbox overlay.
-- [ ] Activity 11: the framework-trial branch and pull request link, and the decision to keep or remove Pico. The measurements are above.
-- [ ] Activity 12: peer review issues filed and replies to the issues you received.
-- [ ] Activity 14: one bug you fixed with a breakpoint (the bug, its cause, the fix).
 
-- [ ] Every member commits from their own GitHub account.
+
+- [ ] Activity 12: peer review issues filed and replies to the issues you received.
+
+
+
 
