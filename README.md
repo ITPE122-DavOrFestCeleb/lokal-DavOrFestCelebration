@@ -102,7 +102,7 @@ Results taken from the files in this repository. Run on December 20, 2026.
 - Tested `https://itpe122-davorfestceleb.github.io/lokal-DavOrFestCelebration/pages/gallery.html` — `29` requests, `151 B` transferred (`2.7 MB` resources), largest file: `<name>` (`<size>` — check **Disable cache** and reload to see real sizes instead of `(disk cache)`).
 
 ## Specificity log
-```[cite: 10]
+
 Selectors from `css/` and from Pico CSS 2.0.6, with specificity written as (IDs, classes and attributes, elements). Each selector was matched against the elements on every page, then compared by specificity and, for ties, by source order. Rules inside `@media` blocks are not counted.
 
 | Selector | Where | Specificity |
@@ -125,7 +125,8 @@ Selectors from `css/` and from Pico CSS 2.0.6, with specificity written as (IDs,
 ### Flexbox overlay alignment fix
 Flexbox is used for the header and navigation, footer columns, festival cards, the media object, the filter buttons and the form fields, because these are rows or columns of boxes that wrap. Grid is used for the Home page areas (hero, intro, highlights, location), the gallery (repeat(auto-fit, minmax(15rem, 1fr))) and the definition list on Home, because these need aligned rows and columns. The hero uses picture with two image sizes, and all card and gallery images use srcset with 480 px and 960 px files.
 
-### Activity 11: framework trial (measured weight)
+## Framework trial (measured weight)
+
 Pico CSS 2.0.6 is loaded from the jsDelivr CDN on `pages/events.html` only. `framework-theme.css` maps the `--pico-*` variables onto our tokens from `base.css`.
 
 | File | Raw | gzip | brotli |
