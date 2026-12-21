@@ -189,7 +189,7 @@ Pico CSS 2.0.6 is loaded from the jsDelivr CDN on `pages/events.html` only. `fra
 | Member | What they built | Example commit links |
 | :--- | :--- | :--- |
 | Jordan Burac | [Pages, CSS, JavaScript, data or documentation] | https://github.com/ITPE122-DavOrFestCeleb/lokal-DavOrFestCelebration/tree/fd03a9853c85f9507693f0d2f5760f6888060f04 , https://github.com/ITPE122-DavOrFestCeleb/lokal-DavOrFestCelebration/commit/77a2229d110bca1e8bdde9631427aec9a8169552
-| [Mikko Budiongan] | [Final UI/UX Design, CSS Styling, Visual Assets, JavaScript Functionality, and Page Improvements] | [Commit 1: [https://github.com/ITPE122-DavOrFestCeleb/lokal-DavOrFestCelebration/commit/a4062edb07dc7f66076324c7dfecbc7f00a0e9c9](https://github.com/ITPE122-DavOrFestCeleb/lokal-DavOrFestCelebration/commit/a4062edb07dc7f66076324c7dfecbc7f00a0e9c9)] |
+| [Mikko Budiongan] | [Final UI/UX Design, CSS Styling, Visual Assets, JavaScript Functionality, and Page Improvements] |  https://github.com/ITPE122-DavOrFestCeleb/lokal-DavOrFestCelebration/commit/a4062edb07dc7f66076324c7dfecbc7f00a0e9c9](https://github.com/ITPE122-DavOrFestCeleb/lokal-DavOrFestCelebration/commit/a4062edb07dc7f66076324c7dfecbc7f00a0e9c9)] |
 | Florence Rey Fullero | [Pages, CSS, JavaScript, data or documentation] | https://github.com/ITPE122-DavOrFestCeleb/lokal-DavOrFestCelebration/commit/c2472d73c037e974967521ab77e26f27e2a59628 |
 
 
