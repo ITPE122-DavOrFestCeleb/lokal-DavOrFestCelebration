@@ -1,7 +1,7 @@
 # Davao Oriental Festivals and Events Portal
 
 *Discover the culture, celebrate the tradition.* A Project Lokal site for ITPE 122, built with plain HTML, CSS and JavaScript.
-Rename the repository to `lokal-<group-name>` and publish it with GitHub Pages (Activity 6).
+Rename the repository to lokal-DavOrFestCelebration and publish it with GitHub Pages (Activity 6).
 
 ## Subject, visitors and goals
 - **Subject:** the festivals and events of Davao Oriental, from Mati City and nine other municipalities.
@@ -186,7 +186,7 @@ Pico CSS 2.0.6 is loaded from the jsDelivr CDN on `pages/events.html` only. `fra
 | :--- | :--- | :--- |
 | Jordan Burac | [Pages, CSS, JavaScript, data or documentation] | https://github.com/ITPE122-DavOrFestCeleb/lokal-DavOrFestCelebration/tree/fd03a9853c85f9507693f0d2f5760f6888060f04 , 77a2229d110bca1e8bdde9631427aec9a8169552
 | [Name] | [Pages, CSS, JavaScript, data or documentation] | [Commit 1](link), [Commit 2](link) |
-| [Name] | [Pages, CSS, JavaScript, data or documentation] | [Commit 1](link), [Commit 2](link) |
+| Rence Fullero | [Pages, CSS, JavaScript, data or documentation] | [Commit 1](link), [Commit 2](link) |
 
 
 
