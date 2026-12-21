@@ -45,3 +45,13 @@
   .home-grid{grid-template-columns:1fr 1fr;grid-template-areas:"hero hero" "intro location" "highlights highlights"}
   .split{grid-template-columns:3fr 2fr}
 }
+.brand-logo{height:2.5rem;width:auto}
+
+/* Banig pattern bands (header and footer) */
+.weave{
+  height:3rem;
+  border:0;
+  box-shadow:none;
+  background:var(--color-primary-deep) url('../images/banig-pattern.png') repeat-x center / auto 100%;
+}
+.site-header .weave{height:1.75rem}

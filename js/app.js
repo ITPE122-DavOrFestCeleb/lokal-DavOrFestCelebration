@@ -23,16 +23,31 @@ const cardHtml = (item, level, first = false) => `<article class="card">
   <img src="${root}${esc(item.imageSmall)}" srcset="${root}${esc(item.imageSmall)} 480w, ${root}${esc(item.image)} 960w" sizes="(min-width: 64rem) 22rem, (min-width: 40rem) 50vw, 100vw" width="960" height="600" loading="${first ? 'eager' : 'lazy'}"${first ? ' fetchpriority="high"' : ''} alt="${esc(item.alt || `Illustration card for the ${item.name} in ${item.municipality}`)}">
   <div class="card-body"><p class="meta"><span>${esc(item.municipality)}</span><span>${esc(item.category)}</span></p>
   <h${level}>${esc(item.name)}</h${level}>${badgeHtml(item)}
-  <p>${esc(item.summary)}</p><p class="detail">${esc(priceOrDetail(item))}${item.verified ? '' : ' (unverified)'}</p>
+  <p class="summary">${esc(item.summary)}</p><p class="detail">${esc(priceOrDetail(item))}${item.verified ? '' : ' (unverified)'}</p>
   <p class="more" hidden>${esc(item.description)}</p>
   <button class="btn btn-outline" type="button" data-more aria-expanded="false">Read more</button></div></article>`;
+
+/* Pop-up that shows the full festival details */
+function getDialog() {
+  let dlg = $('#festival-dialog');
+  if (dlg) return dlg;
+  dlg = document.createElement('dialog');
+  dlg.id = 'festival-dialog';
+  dlg.innerHTML = '<button class="dlg-close" type="button" aria-label="Close">&times;</button><img class="dlg-img" alt=""><div class="dlg-body"></div>';
+  document.body.appendChild(dlg);
+  dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('.dlg-close')) dlg.close(); });
+  return dlg;
+}
 
 /* One listener on the card container handles every "Read more" button */
 function watchCards(container) {
   container.addEventListener('click', e => {
     const btn = e.target.closest('[data-more]'); if (!btn) return;
-    const more = btn.previousElementSibling, open = more.hidden;
-    more.hidden = !open; btn.setAttribute('aria-expanded', open); btn.textContent = open ? 'Show less' : 'Read more';
+    const card = btn.closest('.card'), dlg = getDialog(), img = $('img', card);
+    $('.dlg-img', dlg).src = img.currentSrc || img.src;
+    $('.dlg-img', dlg).alt = img.alt;
+    $('.dlg-body', dlg).innerHTML = `<p class="meta">${$('.meta', card).innerHTML}</p><h2>${$('h2, h3', card).innerHTML}</h2><p class="detail">${$('.detail', card).innerHTML}</p><p>${$('.more', card).innerHTML}</p>`;
+    dlg.showModal();
   });
 }
 
@@ -118,3 +133,9 @@ function initContact() {
 if (page === 'index') initHome();
 if (page === 'offerings') initOfferings();
 if (page === 'contact') initContact();
+if (page === 'events') {
+  document.querySelectorAll('tbody td:last-child').forEach(td => {
+    const ok = td.textContent === 'Confirmed';
+    td.innerHTML = `<span class="pill${ok ? ' pill-ok' : ''}">${esc(td.textContent)}</span>`;
+  });
+}

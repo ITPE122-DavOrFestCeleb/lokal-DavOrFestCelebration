@@ -14,20 +14,37 @@
 <body data-page="contact" data-root="../">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="bar container">
-<a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span><span>Davao Oriental<small>Festivals and Events Portal</small></span></a>
+<a class="brand" href="../index.html"><img class="brand-logo" src="../images/logo.jpg" alt="Davao Oriental Festivals and Events Portal logo"><span>Davao Oriental<small>Festivals and Events Portal</small></span></a>
 <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
 <nav id="site-nav" class="site-nav" aria-label="Main"><ul><li><a href="../index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="offerings.html">Festivals</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="events.html">Events</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul></nav></div><div class="weave" aria-hidden="true"></div></header>
-<main id="main" class="container stack"><h1>Contact and feedback</h1>
-<div class="split"><form id="contact-form" novalidate aria-describedby="form-status">
+
+<main id="main" class="container stack contact-page">
+<header class="page-head">
+  <h1>Contact and feedback</h1>
+  <p>Send a question, correction or suggestion about the festivals.</p>
+</header>
+
+<div class="split">
+<section class="card form-card" aria-label="Contact form">
+<form id="contact-form" novalidate aria-describedby="form-status">
 <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required aria-describedby="err-name"><p class="error" id="err-name"></p></div>
 <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="err-email"><p class="error" id="err-email"></p></div>
 <div class="field"><label for="phone">Mobile number (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="err-phone"><p class="error" id="err-phone"></p></div>
 <div class="field"><label for="visit">Planned visit date (optional)</label><input id="visit" name="visit" type="date" aria-describedby="err-visit"><p class="error" id="err-visit"></p></div>
 <div class="field"><label for="subject">Subject</label><select id="subject" name="subject" required aria-describedby="err-subject"><option value="">Choose a subject</option><option>Correction to festival information</option><option>Suggest an event</option><option>Share a photograph</option><option>General feedback</option></select><p class="error" id="err-subject"></p></div>
 <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="6" required aria-describedby="err-message"></textarea><p class="error" id="err-message"></p></div>
-<button class="btn" type="submit">Send message</button><p class="state" id="form-status" role="status" aria-live="polite" hidden></p></form>
-<div class="stack"><section><h2>Where we are</h2><p>Davao Oriental, on the Pacific coast of Mindanao, Philippines. The provincial capital is Mati City.</p></section>
-<section><h2>Inquiry hours</h2><p>Monday to Friday, 8:00 AM to 5:00 PM, Philippine Time.</p><p>Right now: <span class="badge" id="desk-status">Checking</span></p></section></div></div></main>
+<button class="btn" type="submit">Send message</button>
+<p class="state" id="form-status" role="status" aria-live="polite" hidden></p>
+</form>
+</section>
+
+<div class="stack">
+<section class="card info-card"><h2>Where we are</h2><p>Davao Oriental, on the Pacific coast of Mindanao, Philippines. The provincial capital is Mati City.</p></section>
+<section class="card info-card"><h2>Inquiry hours</h2><p>Monday to Friday, 8:00 AM to 5:00 PM, Philippine Time.</p><p>Right now: <span class="badge" id="desk-status">Checking</span></p></section>
+</div>
+</div>
+</main>
+
 <footer class="site-footer"><div class="weave" aria-hidden="true"></div><div class="foot container">
 <section><h2>Inquiry hours</h2><p>Monday to Friday, 8:00 AM to 5:00 PM, Philippine Time.</p></section>
 <section><h2>Contact</h2><p>Davao Oriental, Philippines</p><p><a href="contact.html">Send an inquiry</a></p></section>

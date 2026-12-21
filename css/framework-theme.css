@@ -1,4 +1,9 @@
 /* framework-theme.css: maps Pico CSS variables onto the site's design tokens (see base.css). */
+/* framework-theme.css */
+:root{
+  font-size:100%;
+}
+
 :root{
   --pico-primary:var(--color-link); --pico-primary-background:var(--color-primary); --pico-primary-hover:var(--color-accent);
   --pico-font-family:var(--font-body); --pico-color:var(--color-text); --pico-background-color:var(--color-bg);
@@ -6,3 +11,8 @@
   --pico-border-radius:var(--radius);
 }
 h1,h2,h3{font-family:var(--font-head)}
+
+body > header,
+body > footer {
+  padding-block: 0;
+}
