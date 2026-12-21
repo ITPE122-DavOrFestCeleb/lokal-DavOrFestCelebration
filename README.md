@@ -186,7 +186,7 @@ Pico CSS 2.0.6 is loaded from the jsDelivr CDN on `pages/events.html` only. `fra
 | :--- | :--- | :--- |
 | Jordan Burac | [Pages, CSS, JavaScript, data or documentation] | https://github.com/ITPE122-DavOrFestCeleb/lokal-DavOrFestCelebration/tree/fd03a9853c85f9507693f0d2f5760f6888060f04 , 77a2229d110bca1e8bdde9631427aec9a8169552
 | [Name] | [Pages, CSS, JavaScript, data or documentation] | [Commit 1](link), [Commit 2](link) |
-| Florence Rey Fullero | [Pages, CSS, JavaScript, data or documentation] | [Commit 1](link), [Commit 2](link) |
+| Florence Rey Fullero | [Pages, CSS, JavaScript, data or documentation] | https://github.com/ITPE122-DavOrFestCeleb/lokal-DavOrFestCelebration/commit/c2472d73c037e974967521ab77e26f27e2a59628 |
 
 
 
